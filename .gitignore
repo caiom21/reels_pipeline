@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+venv/
+logs/
+temp/
+processando/
+pronto/
+models/
+realesrgan/
+entrada/
+*.onnx
+*.log
